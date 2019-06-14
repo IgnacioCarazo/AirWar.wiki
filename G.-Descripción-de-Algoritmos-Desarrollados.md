@@ -1,0 +1,17 @@
+# Grafos
+
+Con el objetivo de recorrer el camino más corto (en cuestión de los pesos) desde un vértice hasta cualquier otro se implementó el algoritmo Floyd.
+
+Este algoritmo consiste en **procesar una matriz adyacente con los respectivos pesos y retornar dos matrices**. La primera nos proporciona la suma de pesos de menor valor para llegar de un vértice a cualquier otro y la segunda matriz nos proporciona la ruta que debe de ser seguida para realizar este recorrido entre un par de nodos. Siguiendo con el grafo expuesto anteriormente, la matriz con las distancias mas cortas entre cualquier par de nodos es la siguiente:
+
+![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560545016/Sin_t%C3%ADtulo_ieefd9.png)
+
+Donde la interpretación de la figura anterior es la siguiente:
+
+Cada fila de la matriz representa los vértices de partida y las columnas los vértices de llegada, donde el valor en la casilla que los relaciona corresponde a la distancia mínima para lograr moverse entre eses par de vértices a través de lo que vendría siendo la rutas mas corta. 
+
+Seguidamente se muestra la segunda matriz:
+
+![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560545676/Sin_t%C3%ADtulo1_tvcz3e.png)
+
+Esta ultima matriz representa la secuencia de nodos por los cuales hay que moverse para llegar de un vértice a otro en caso de que exista la posibilidad de hacerlo donde el valor que se almacena entre las casillas es el nodo siguiente al que hay que desplazarse, para continuar con el recorrido debemos de verificar en la fila del vértice encontrado en la casilla cual es el siguiente y así sucesivamente
