@@ -3,7 +3,9 @@ Para finalizar el curso y poner a prueba el TDA conocido como Grafo, se desarrol
 La finalidad del juego es poner a prueba estas estructuras de datos, las cuales son ampliamente usadas en ámbitos tales como: 
 
 Sociología Química
+
 Geografía 
+
 Ingeniería eléctrica e industrial
 
 Por tanto, resulta útil conocer acerca de estas, su implementación, sus operaciones mas importantes y los algoritmos asociados y más significativos para manipularlos.
