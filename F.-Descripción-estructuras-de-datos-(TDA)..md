@@ -1,4 +1,4 @@
-#Grafo
+# Grafo
 
 Un grafo G agrupa entes físicos o conceptuales y las relaciones entre ellos. Un grafo está formado por un conjunto de **vértices** (Entes) , y un conjunto de **arcos** A, que representan las relaciones entre un par de vértices, generando entre ellos, un nuevo concepto conocido como **adyacencia**. Un grafo se representa con el par G = (V, A). Pueden ser **dirigidos**, si sus arcos tienen un sentido o dirección, o **no dirigidos**, donde sus arcos no tienen una dirección entre la relación de nodos. Como los arcos son quienes relacionan a los vértices, en ocasiones se les asocia un **peso**, el cual representa cierta relación que existe entre estos vértices.
 
