@@ -1,4 +1,4 @@
-# Grafos
+# Algoritmo Floyd
 
 Con el objetivo de recorrer el camino más corto (en cuestión de los pesos) desde un vértice hasta cualquier otro se implementó el algoritmo Floyd.
 
