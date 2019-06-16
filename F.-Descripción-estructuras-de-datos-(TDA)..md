@@ -10,7 +10,7 @@ Para este tipo de grafos se les asocia un **grado** de entrada y salida a cada v
 
 # Representación de los grafos.
 
-Los grafos pueden representarse mediante un **arreglo** **bidimensional** conocida como matriz de adyacencia donde la virtud de esta representación se debe a que tanta cantidad de arcos se vayan a generar en nuestro grafo, donde si estos son generados en gran cantidad (formando un **grafo** **denso**), esta sería la mejor opción. La representación de cómo se almacenarían las relaciones (los arcos) con sus respectivos pesos entre los arcos sería tal como en la siguiente figura, donde los ceros indican relación en si mismos y los infinitos que no existe arco que relacione dichos vértice y los valores distintos a los dos mencionados son el peso que relaciona a los vertices.
+Los grafos pueden representarse mediante un **arreglo** **bidimensional** conocida como matriz de adyacencia donde la virtud de esta representación se debe a que tanta cantidad de arcos se vayan a generar en nuestro grafo, donde si estos son generados en gran cantidad (formando un **grafo** **denso**), esta sería la mejor opción. La representación de cómo se almacenarían las relaciones (los arcos) con sus respectivos pesos entre los vertices sería tal y como se muestra en la siguiente figura, donde los ceros indican relación en si mismos y los infinitos que no existe arco que relacione dichos vértice. Los valores distintos a los dos mencionados son el peso que relaciona a los vertices.
 
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560545250/vfds_x5qhyk.png)
 
