@@ -15,3 +15,13 @@ Seguidamente se muestra la segunda matriz:
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560545676/Sin_t%C3%ADtulo1_tvcz3e.png)
 
 Esta ultima matriz representa la secuencia de nodos por los cuales hay que moverse para llegar de un vértice a otro en caso de que exista la posibilidad de hacerlo donde el valor que se almacena entre las casillas es el nodo siguiente al que hay que desplazarse, para continuar con el recorrido debemos de verificar en la fila del vértice encontrado en la casilla cual es el siguiente y así sucesivamente
+
+# Algoritmo Warshall
+
+Este algoritmo calcula la matriz de caminos P (también llamado cierre transitivo) de un grafo G de n
+vértices, representado por su matriz de adyacencia A. La estrategia que sigue el algoritmo consiste
+en definir, a nivel lógico, una secuencia de matrices de orden n:  P0, P1, P2, P3 ... Pn; los
+elementos de cada una de las matrices P
+k[i,j] tienen el valor 0 si no hay camino y 1 si existe un
+camino del vértice i y al j.
+La matriz P0 es la matriz de adyacencia
