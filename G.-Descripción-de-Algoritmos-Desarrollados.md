@@ -22,4 +22,9 @@ Este algoritmo calcula la matriz de caminos P (también llamado cierre transitiv
 La matriz P0 es la matriz de adyacencia.
 
 Los elementos P(i,j) de P1 son igual a 1 si lo son(o si existe un arco) en la matriz P0, o bien si se puede formar un
-camino desde el vértice vi a vj, con la ayuda del vértice 1. En definitiva, P1[i,j] = 1 si lo es P0[i,j], o bien, hay un camino
+camino desde el vértice vi a vj, con la ayuda del vértice 1. En definitiva, P1[i,j] = 1 si lo es P0[i,j], o bien, hay un camino: 
+
+![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560659125/Sin_t%C3%ADtulo_u9xnfc.png)
+
+La matriz P2 se forma a partir de P1, añadiendo el vértice 2 para poder formar camino entre dos vértices todavía no conectados.
+La diferencia entre dos matrices consecutivas Pk y Pk-1 viene dada por la incorporación del vértice de orden k, para estudiar si es posible formar camino del vértice i y al j con la ayuda del vértice k
