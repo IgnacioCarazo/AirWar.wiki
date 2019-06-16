@@ -14,3 +14,4 @@ Los grafos pueden representarse mediante un **arreglo** **bidimensional** conoci
 
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560545250/vfds_x5qhyk.png)
 
+En la matriz anterior, cada fila representa un vertice y cada columna la "interaccion" o manera en que se relaciona con los demás vértices del grafo. 
