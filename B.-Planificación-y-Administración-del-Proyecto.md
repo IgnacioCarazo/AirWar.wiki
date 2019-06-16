@@ -3,7 +3,7 @@
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560670841/Sin_t%C3%ADtulo1_hawcr7.png)
 
 
-Distribución de historias de usuario por criticalidad y secuencia de uso
+## Distribución de historias de usuario por criticalidad y secuencia de uso
 
 A continuación se mostrará una matriz para asignar la criticalidad y secuencia de uso que van a tener las tareas establecidas en cada bloque de historias de uso. La clasificación de los colores para la matriz se explicarán a continuación:
 
