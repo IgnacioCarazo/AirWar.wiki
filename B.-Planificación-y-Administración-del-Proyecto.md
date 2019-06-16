@@ -17,5 +17,6 @@ A continuación se mostrará una matriz para asignar la criticalidad y secuencia
 
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560671766/Sin_t%C3%ADtulo2_zkuicj.png)
 
+## Plan de iteraciones en forma de desarrollo incremental y asignación de tareas a cada miembro del equipo
 
-![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560543342/Sin_t%C3%ADtulo4_b3aotq.png)
+![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560704772/Sin_t%C3%ADtulo3_cgaxkf.png)
