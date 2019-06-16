@@ -15,7 +15,7 @@ A continuación se mostrará una matriz para asignar la criticalidad y secuencia
 
 4.Color Verde: representa el nivel de prioridad “Bajo”, por lo que es poco urgente y no tan importante
 
-![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560543566/Sin_t%C3%ADtulo3_bqbhad.png)
+![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560671766/Sin_t%C3%ADtulo2_zkuicj.png)
 
 
 ![](http://res.cloudinary.com/dxl68kzoe/image/upload/v1560543342/Sin_t%C3%ADtulo4_b3aotq.png)
